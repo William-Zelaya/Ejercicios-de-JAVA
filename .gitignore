@@ -1,0 +1,26 @@
+# --- NetBeans ---
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+*.nbattrs
+
+# --- Maven ---
+target/
+
+# --- Archivos del IDE ---
+*.iml
+*.ipr
+*.iws
+.idea/
+.classpath
+.project
+.settings/
+
+# --- Archivos del sistema ---
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
